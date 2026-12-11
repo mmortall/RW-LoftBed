@@ -36,6 +36,8 @@ namespace zed_0xff.LoftBed
 
             List<Thing> nearThings = new List<Thing>();
             foreach (IntVec3 nearLoc in nearLocs){
+                if (!nearLoc.InBounds(map))
+                    continue;
                 foreach (Thing thingNear in map.thingGrid.ThingsListAtFast(nearLoc)){
                     if (!(thingNear is Building || thingNear is Blueprint))
                         continue;
@@ -72,7 +74,7 @@ namespace zed_0xff.LoftBed
 
 		static bool isForbidden(ThingDef def)
 		{
-			return (def != null && (def == VThingDefOf.LoftBed || def.fillPercent > LoftBedMod.Settings.maxFillPercent || def.holdsRoof));
+			return (def != null && (def.HasComp(typeof(CompLoftBed)) || def.fillPercent > LoftBedMod.Settings.maxFillPercent || def.holdsRoof));
 		}
 	}
 }

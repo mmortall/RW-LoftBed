@@ -3,11 +3,13 @@
   <name>Loft Bed</name>
   <author>zed_0xff</author>
   <packageId>zed.0xff.LoftBed</packageId>
-  <url>https://github.com/zed-0xff/RW-LoftBed</url>
+  <modVersion>1.1.1-hsk</modVersion>
+  <url>https://github.com/mmortall/RW-LoftBed</url>
   <supportedVersions>
     <li>1.4</li>
     <li>1.5</li>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <description><![CDATA[<color=#1a8bff><b>Loft Bed</b></color>
 
@@ -41,4 +43,8 @@ https://ko-fi.com/K3K81Z3W5 or https://www.patreon.com/zed_0xff]]></description>
           <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
       </li>
   </modDependencies>
+  <loadAfter>
+      <li>brrainz.harmony</li>
+      <li>skyarkhangel.HSK</li>
+  </loadAfter>
 </ModMetaData>

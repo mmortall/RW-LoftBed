@@ -53,7 +53,7 @@ namespace zed_0xff.LoftBed
 
         public override string SettingsCategory()
         {
-            return "LoftBed".Translate();
+            return Init.IsHskActive ? string.Empty : "LoftBed".Translate().ToString();
         }
     }
 }

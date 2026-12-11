@@ -1,2 +1,5 @@
 *.pdb
 obj
+bin
+dist
+1.7/Assemblies/*.dll

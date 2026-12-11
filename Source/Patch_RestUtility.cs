@@ -54,7 +54,7 @@ namespace zed_0xff.LoftBed {
                 return;
 
             if ( bedThing is Building_Bed bed
-                && (BedCache.isLoftBed(bed) || LoftBedOccupantUtility.HasOverlappingBed(bed))
+                && (Init.IsHskActive || BedCache.isLoftBed(bed) || LoftBedOccupantUtility.HasOverlappingBed(bed))
                 && !LoftBedOccupantUtility.CanSleeperReserveBedAfterDelivery(bed, sleeper, traveler) ){
                 __result = false;
             }
@@ -69,7 +69,7 @@ namespace zed_0xff.LoftBed {
             if ( bed == null || takee == null || taker == takee )
                 return true;
 
-            if ( !BedCache.isLoftBed(bed) && !LoftBedOccupantUtility.HasOverlappingBed(bed) )
+            if ( !Init.IsHskActive && !BedCache.isLoftBed(bed) && !LoftBedOccupantUtility.HasOverlappingBed(bed) )
                 return true;
 
             if ( LoftBedOccupantUtility.CanSleeperReserveBedAfterDelivery(bed, takee, taker) )

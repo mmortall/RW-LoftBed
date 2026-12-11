@@ -13,7 +13,7 @@ namespace zed_0xff.LoftBed {
         {
             if (thing is Pawn pawn){
                 Building_Bed bed = pawn.CurrentBed();
-                if ( bed != null && bed.def == VThingDefOf.LoftBed ) {
+                if ( BedCache.isLoftBed(bed) ) {
                     __result.y += LoftBedMod.Settings.f1;
                 }
             } else if ( BedCache.isLoftBed(thing) ){
